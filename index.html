@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>MacBlick · Hilfe und Datenschutz</title>
+  <style>
+    :root { font: 17px/1.6 system-ui, sans-serif; color-scheme: light dark; }
+    body { margin: 0; background: light-dark(#f0f4ff,#0c1221); color: light-dark(#112042,#edf3ff); }
+    main { max-width: 44rem; padding: 4rem 1.35rem 5rem; margin: auto; }
+    h1 { font-size: clamp(3rem,9vw,5rem); line-height: 1; letter-spacing: -.06em; margin: 0 0 1rem; }
+    h2 { line-height: 1.2; margin: 0 0 .8rem; }
+    section { margin-block: 1.4rem; padding: clamp(1.25rem,4vw,2.5rem); background: light-dark(#fff,#141f35); border-radius: 1.2rem; }
+    a { color: light-dark(#1742a9,#a2d2ff); text-underline-offset: .15em; }
+    summary { font-weight: 650; cursor: pointer; }
+    details { margin-block: .75rem; }
+    nav { display: flex; gap: 1.1rem; flex-wrap: wrap; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>MacBlick</h1>
+      <p>Steuere deinen Mac vom iPad oder iPhone.</p>
+      <nav aria-label="Navigation">
+        <a href="#hilfe">Hilfe</a>
+        <a href="#datenschutz">Datenschutz</a>
+      </nav>
+    </header>
+    <section id="hilfe">
+      <h2>Hilfe</h2>
+      <details open>
+        <summary>Mit dem Mac verbinden</summary>
+        <ol>
+          <li>Öffne am Mac Systemeinstellungen → Allgemein → Freigabe. Aktiviere Bildschirmfreigabe oder nutze die vorhandene entfernte Verwaltung.</li>
+          <li>Erlaube deinem Mac-Konto den Zugriff. Bei entfernter Verwaltung braucht es die Rechte „Beobachten“ und „Steuern“.</li>
+          <li>Wähle den Mac in MacBlick unter „In der Nähe“ aus. Melde dich mit deinem Mac-Benutzernamen und dem zugehörigen Passwort an.</li>
+        </ol>
+      </details>
+      <details>
+        <summary>Verbindung über dein VPN</summary>
+        <p>Verbinde das VPN auf dem iPad oder iPhone. Füge den Mac über seine interne IP-Adresse oder einen im VPN auflösbaren Hostnamen hinzu. Der Standardport ist TCP 5900. Bonjour-Suche hängt von der Netzkonfiguration ab.</p>
+      </details>
+      <details>
+        <summary>Touch, Maus und Tastatur</summary>
+        <p>Tippen klickt. Tippen mit zwei Fingern öffnet das Kontextmenü. Einen Finger gedrückt halten und bewegen zieht Objekte. Zwei Finger wischen scrollt in der eingepassten Ansicht. Maus, Trackpad und externe Tastatur werden unterstützt.</p>
+      </details>
+      <p>Kontakt für Support und Datenschutz: <a href="mailto:macblick@post.schreiber.info">macblick@post.schreiber.info</a></p>
+    </section>
+    <section id="datenschutz">
+      <h2>Datenschutz</h2>
+      <p>Verantwortlich für MacBlick ist Gabriel Schreiber. Datenschutzfragen kannst du an <a href="mailto:macblick@post.schreiber.info">macblick@post.schreiber.info</a> richten.</p>
+      <p>MacBlick sucht per Bonjour im lokalen Netzwerk nach Macs. Die App verarbeitet Bildschirmdaten, Anmeldeinformationen sowie Steuer- und Tastatureingaben ausschließlich für die Verbindung mit dem von dir gewählten Rechner. MacBlick betreibt dafür keinen eigenen Vermittlungsserver.</p>
+      <p>Gespeicherte Verbindungseinträge wie Anzeigename, Adresse, Port und optionaler Benutzername verbleiben in den Einstellungen der App. Mac-Passwörter speichert die App nicht dauerhaft. Du kannst gespeicherte Einträge in MacBlick entfernen.</p>
+      <p>MacBlick enthält kein Tracking, keine Werbung und keine eigene Analyse. Verbindungsdaten werden direkt mit deinem gewählten Rechner ausgetauscht. Für Zugriff von unterwegs verwende ein VPN.</p>
+      <p>Wenn du uns per E-Mail kontaktierst, verwenden wir die Nachricht und deine Kontaktdaten zur Bearbeitung deiner Anfrage. Du kannst Auskunft, Berichtigung oder Löschung deiner Daten anfragen. Diese Website wird über GitHub Pages bereitgestellt. Beim Seitenaufruf kann der Hostinganbieter technische Verbindungsdaten verarbeiten. <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzhinweise von GitHub</a></p>
+    </section>
+  </main>
+</body>
+</html>
