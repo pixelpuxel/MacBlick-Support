@@ -3,59 +3,66 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light dark">
-  <title>MacBlick · Hilfe und Datenschutz</title>
-  <style>
-    :root { font: 17px/1.6 system-ui, sans-serif; color-scheme: light dark; }
-    body { margin: 0; background: light-dark(#f0f4ff,#0c1221); color: light-dark(#112042,#edf3ff); }
-    main { max-width: 44rem; padding: 4rem 1.35rem 5rem; margin: auto; }
-    h1 { font-size: clamp(3rem,9vw,5rem); line-height: 1; letter-spacing: -.06em; margin: 0 0 1rem; }
-    h2 { line-height: 1.2; margin: 0 0 .8rem; }
-    section { margin-block: 1.4rem; padding: clamp(1.25rem,4vw,2.5rem); background: light-dark(#fff,#141f35); border-radius: 1.2rem; }
-    a { color: light-dark(#1742a9,#a2d2ff); text-underline-offset: .15em; }
-    summary { font-weight: 650; cursor: pointer; }
-    details { margin-block: .75rem; }
-    nav { display: flex; gap: 1.1rem; flex-wrap: wrap; }
-  </style>
+  <meta name="description" content="Mit MacBlick steuerst du deinen Mac vom iPad und iPhone – im eigenen Netzwerk oder über dein vorhandenes VPN.">
+  <meta name="theme-color" content="#f5f2e9">
+  <title>MacBlick – Dein Mac. In Reichweite.</title>
+  <link rel="icon" href="assets/icon.png">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <main>
-    <header>
-      <h1>MacBlick</h1>
-      <p>Steuere deinen Mac vom iPad oder iPhone.</p>
-      <nav aria-label="Navigation">
-        <a href="#hilfe">Hilfe</a>
-        <a href="#datenschutz">Datenschutz</a>
-      </nav>
-    </header>
-    <section id="hilfe">
-      <h2>Hilfe</h2>
-      <details open>
-        <summary>Mit dem Mac verbinden</summary>
-        <ol>
-          <li>Öffne am Mac Systemeinstellungen → Allgemein → Freigabe. Aktiviere Bildschirmfreigabe oder nutze die vorhandene entfernte Verwaltung.</li>
-          <li>Erlaube deinem Mac-Konto den Zugriff. Bei entfernter Verwaltung braucht es die Rechte „Beobachten“ und „Steuern“.</li>
-          <li>Wähle den Mac in MacBlick unter „In der Nähe“ aus. Melde dich mit deinem Mac-Benutzernamen und dem zugehörigen Passwort an.</li>
-        </ol>
-      </details>
-      <details>
-        <summary>Verbindung über dein VPN</summary>
-        <p>Verbinde das VPN auf dem iPad oder iPhone. Füge den Mac über seine interne IP-Adresse oder einen im VPN auflösbaren Hostnamen hinzu. Der Standardport ist TCP 5900. Bonjour-Suche hängt von der Netzkonfiguration ab.</p>
-      </details>
-      <details>
-        <summary>Touch, Maus und Tastatur</summary>
-        <p>Tippen klickt. Tippen mit zwei Fingern öffnet das Kontextmenü. Einen Finger gedrückt halten und bewegen zieht Objekte. Zwei Finger wischen scrollt in der eingepassten Ansicht. Maus, Trackpad und externe Tastatur werden unterstützt.</p>
-      </details>
-      <p>Kontakt für Support und Datenschutz: <a href="mailto:macblick@post.schreiber.info">macblick@post.schreiber.info</a></p>
+  <header class="wrap header">
+    <a class="brand" href="#start"><img src="assets/icon.png" width="48" height="48" alt="">MacBlick</a>
+    <nav aria-label="Navigation"><a href="#bilder">App ansehen</a><a href="#hilfe">Hilfe</a><a href="#datenschutz">Datenschutz</a></nav>
+  </header>
+  <main id="start">
+    <section class="wrap hero">
+      <div class="hero-copy"><div><p class="eyebrow">Fernsteuerung für iPad und iPhone</p><h1>Dein Mac.<br>In Reichweite<span>.</span></h1></div>
+        <div class="intro"><p>Vom Sofa noch schnell etwas am Mac erledigen. Unterwegs auf deinen Schreibtisch schauen. Oder mit dem Apple Pencil genau die richtige Stelle treffen.</p><p>MacBlick macht deinen Mac auf dem iPad und iPhone bedienbar. Direkt über dein eigenes Netzwerk.</p>
+        <div class="actions"><a class="button primary" href="#bilder">App ansehen ↓</a><a class="button" href="#hilfe">So funktioniert’s ↗</a></div>
+        <p class="status">Für iPad und iPhone · 0,99 € einmalig in Deutschland<br>App-Store-Veröffentlichung in Vorbereitung</p></div></div>
+      <figure class="hero-visual">
+        <div class="hero-caption"><span class="dot"></span> DEIN SCHREIBTISCH<p>Alles da.<br>Auch unterwegs.</p></div>
+        <div class="tablet"><img src="assets/ipad-sample.jpg" alt="MacBlick auf einem iPad mit der Mac-App Snapmark und einem foto eines Alpensees."></div>
+        <div class="phone"><img src="assets/iphone-demo.jpg" alt="Die MacBlick-Demo auf einem iPhone."></div>
+        <figcaption>Echte MacBlick-Oberfläche · Verbindung mit einem Beispielbildschirm</figcaption>
+      </figure>
     </section>
-    <section id="datenschutz">
-      <h2>Datenschutz</h2>
-      <p>Verantwortlich für MacBlick ist Gabriel Schreiber. Datenschutzfragen kannst du an <a href="mailto:macblick@post.schreiber.info">macblick@post.schreiber.info</a> richten.</p>
-      <p>MacBlick sucht per Bonjour im lokalen Netzwerk nach Macs. Die App verarbeitet Bildschirmdaten, Anmeldeinformationen sowie Steuer- und Tastatureingaben ausschließlich für die Verbindung mit dem von dir gewählten Rechner. MacBlick betreibt dafür keinen eigenen Vermittlungsserver.</p>
-      <p>Gespeicherte Verbindungseinträge wie Anzeigename, Adresse, Port und optionaler Benutzername verbleiben in den Einstellungen der App. Mac-Passwörter speichert die App nicht dauerhaft. Du kannst gespeicherte Einträge in MacBlick entfernen.</p>
-      <p>MacBlick enthält kein Tracking, keine Werbung und keine eigene Analyse. Verbindungsdaten werden direkt mit deinem gewählten Rechner ausgetauscht. Für Zugriff von unterwegs verwende ein VPN.</p>
-      <p>Wenn du uns per E-Mail kontaktierst, verwenden wir die Nachricht und deine Kontaktdaten zur Bearbeitung deiner Anfrage. Du kannst Auskunft, Berichtigung oder Löschung deiner Daten anfragen. Diese Website wird über GitHub Pages bereitgestellt. Beim Seitenaufruf kann der Hostinganbieter technische Verbindungsdaten verarbeiten. <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzhinweise von GitHub</a></p>
-    </section>
+    <section class="section"><div class="wrap">
+      <p class="eyebrow">Drei Dinge, die den Unterschied machen</p><h2>Dein Schreibtisch.<br>Deine Bedienung.</h2>
+      <div class="grid3">
+        <article class="feature"><h3>Finden &amp; verbinden.</h3><p>Macs im WLAN werden über Bonjour entdeckt. Hinterlege weitere Rechner per IP-Adresse oder Hostname und bearbeite sie jederzeit.</p></article>
+        <article class="feature"><h3>Präzise treffen.</h3><p>Tippen, ziehen, scrollen, zoomen. Mit sofort sichtbarem lokalem Zeiger und Klickring. Auch Maus, Trackpad und Apple Pencil werden unterstützt.</p></article>
+        <article class="feature"><h3>Mehr Bildschirm.</h3><p>Schalte auf Vollbild, öffne die Tastatur bei Bedarf und wechsle zwischen Mac-Apps. Die Steuerleiste lässt sich jederzeit zurückholen.</p></article>
+      </div>
+    </div></section>
+    <section id="bilder" class="section dark"><div class="wrap">
+      <p class="eyebrow">Ein Blick in die App</p><h2>So fühlt sich MacBlick an.</h2><p class="lead">Ein echter Verbindungsbildschirm mit Snapmark als Beispielszenario und die integrierte Demo zum Ausprobieren der Fernsteuerung.</p>
+      <div class="gallery">
+        <figure><div class="screen-stage stage-blue"><img loading="lazy" src="assets/ipad-sample.jpg" alt="MacBlick zeigt auf dem iPad die Remote-App Snapmark, mit Werkzeugleiste und einem markierten Foto."></div><figcaption><strong>Am iPad arbeiten.</strong> Das große Display bietet Platz zum Schauen, Zoomen und Bedienen deines Macs.</figcaption></figure>
+        <figure><div class="screen-stage stage-mint"><img loading="lazy" src="assets/iphone-demo.jpg" alt="MacBlicks interaktive Demoansicht auf dem iPhone."></div><figcaption><strong>In der Tasche.</strong> Schnell nachsehen und eingreifen. Die Demo funktioniert auch ohne Mac-Verbindung.</figcaption></figure>
+      </div>
+    </div></section>
+    <section class="section"><div class="wrap split">
+      <div><p class="eyebrow">Auch bei langsamer Verbindung</p><h2>Jede Veränderung zählt.</h2><p>MacBlick handelt mit dem Mac komprimierte Bildübertragung aus und fordert Bildänderungen an. Der optionale 16-Bit-Farbmodus kann die Datenmenge reduzieren. In der Verbindungsanzeige siehst du die Bildaktualisierungen und den empfangenen Datenstrom.</p><p>Der lokale Mauszeiger und der Klickring zeigen dir deine Eingaben direkt auf dem Gerät.</p></div>
+      <div class="info"><h3>Netzwerk nach deinem Geschmack.</h3><p>Im selben WLAN findet MacBlick freigegebene Macs über Bonjour. Unterwegs nutzt du dein bereits eingerichtetes VPN. Eine DNS-Suche kann weitere Rechner in deinem Netzwerk finden, wenn passende Einträge vorhanden sind.</p><p>MacBlick verbindet sich direkt mit dem gewählten Rechner. Es gibt keinen Vermittlungsserver.</p></div>
+    </div></section>
+    <section class="section tint"><div class="wrap split">
+      <div><p class="eyebrow">Einmal einrichten</p><h2>Danach geht’s schnell.</h2><p>Speichere deine Macs und auf Wunsch auch die Zugangsdaten geschützt im Schlüsselbund. Entsperre die gespeicherten Anmeldedaten mit Face ID, Touch ID oder Gerätecode.</p></div>
+      <div><h3>Dein Mac braucht nur eine Freigabe.</h3><ol class="steps"><li>Am Mac: Systemeinstellungen → Allgemein → Freigabe öffnen.</li><li>Bildschirmfreigabe oder entfernte Verwaltung aktivieren und dein Mac-Konto berechtigen.</li><li>In MacBlick den Rechner auswählen und anmelden.</li></ol><a class="button" href="#hilfe">Einrichtung im Detail ↗</a></div>
+    </div></section>
+    <section class="section" id="hilfe"><div class="wrap help"><div><p class="eyebrow">Einrichtung und Bedienung</p><h2>Hilf dir schnell.</h2><p>Die wichtigsten Fragen zur Verbindung und Steuerung.</p><a href="mailto:macblick@post.schreiber.info">macblick@post.schreiber.info</a></div><div class="faqs">
+      <details open><summary>Wie verbinde ich mich mit meinem Mac?</summary><p>Öffne am Mac Systemeinstellungen → Allgemein → Freigabe. Aktiviere Bildschirmfreigabe oder entfernte Verwaltung. Erlaube deinem lokalen Mac-Konto den Zugriff. Bei entfernter Verwaltung benötigt es „Beobachten“ und „Steuern“. Wähle den Mac in MacBlick unter „In der Nähe“ aus und melde dich mit deinem Mac-Benutzernamen und Passwort an.</p></details>
+      <details><summary>Funktioniert das auch über VPN?</summary><p>Ja. Verbinde dein bereits eingerichtetes VPN in iOS oder iPadOS. Füge den Mac über seine interne IP-Adresse oder seinen im VPN auflösbaren Hostnamen hinzu. Der Standardport ist TCP 5900. Bonjour und die DNS-Suche hängen von deiner Netzkonfiguration ab. MacBlick stellt selbst keinen VPN-Dienst bereit.</p></details>
+      <details><summary>Wie steuere ich Maus, Tastatur und Apps?</summary><p>Tippen klickt, Tippen mit zwei Fingern öffnet das Kontextmenü, Halten und Bewegen zieht Objekte. Zwei Finger wischen scrollt in der eingepassten Ansicht. Über die Bildschirmleiste erreichst du Tastatur und weitere Befehle, darunter die Mac-App-Auswahl und Spotlight. Maus, Trackpad und externe Tastatur werden unterstützt.</p></details>
+      <details><summary>Wie komme ich aus dem Vollbild zurück?</summary><p>Tippe auf die kleine Schaltfläche oben rechts. Alternativ kannst du mit drei Fingern tippen oder Ctrl+Umschalt+F auf einer Tastatur drücken.</p></details>
+      <details><summary>Wie kann ich eine gespeicherte Adresse ändern?</summary><p>Öffne den gespeicherten Mac über sein Bearbeitungssymbol und ändere die Adresse, den Port oder den Anzeigenamen.</p></details>
+      <details><summary>Was kann ich bei einer langsamen Verbindung tun?</summary><p>Wähle in der Verbindungsansicht die Qualität „Weniger Daten (16 Bit)“. Prüfe auch die Erreichbarkeit des Macs und die Qualität deiner Netzwerkverbindung. Der Sparmodus hängt von der Unterstützung durch den Mac ab.</p></details>
+      <details><summary>Kann ich MacBlick ohne meinen Mac ausprobieren?</summary><p>Ja. Wähle auf der Startseite „Demo ausprobieren“. Du kannst darin die Bedienung direkt testen.</p></details>
+    </div></div></section>
+    <section class="section privacy" id="datenschutz"><div class="wrap split"><div><p class="eyebrow">Datenschutz</p><h2>Dein Mac.<br>Deine Daten.</h2><p>Verantwortlich für MacBlick ist Gabriel Schreiber. Datenschutzfragen kannst du an <a href="mailto:macblick@post.schreiber.info">macblick@post.schreiber.info</a> richten.</p></div>
+      <div><p>MacBlick sucht per Bonjour im lokalen Netzwerk nach Macs und unterstützt die DNS-Dienstsuche. Die App verarbeitet Bildschirmdaten, Anmeldeinformationen sowie Steuer- und Tastatureingaben ausschließlich für die Verbindung mit dem von dir gewählten Rechner. MacBlick betreibt dafür keinen eigenen Vermittlungsserver.</p><p>Gespeicherte Verbindungseinträge wie Anzeigename, Adresse, Port und optionaler Benutzername verbleiben in den Einstellungen der App. Optional gespeicherte Anmeldedaten liegen im Schlüsselbund dieses Geräts und können mit Face ID, Touch ID oder Gerätecode freigegeben werden. Du kannst sie in MacBlick löschen.</p><p>Die App enthält kein Tracking, keine Werbung und keine eigene Analyse. Verbindungsdaten werden direkt mit dem gewählten Rechner ausgetauscht.</p><p>Wenn du uns per E-Mail kontaktierst, verwenden wir die Nachricht und deine Kontaktdaten zur Bearbeitung deiner Anfrage. Du kannst Auskunft, Berichtigung oder Löschung deiner Daten anfragen. Beim Aufruf dieser Website verarbeitet der Hostingdienst technische Verbindungsdaten für die Bereitstellung. Die Supportseite wird auch über GitHub Pages angeboten. <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzhinweise von GitHub</a>.</p></div>
+    </div></section>
   </main>
+  <footer class="wrap footer"><a class="brand" href="#start"><img src="assets/icon.png" width="36" height="36" alt="">MacBlick</a><p>© 2026 Gabriel Schreiber</p><nav aria-label="Fußzeile"><a href="#hilfe">Support</a><a href="#datenschutz">Datenschutz</a></nav></footer>
 </body>
 </html>
